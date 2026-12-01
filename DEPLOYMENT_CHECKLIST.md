@@ -13,8 +13,8 @@
 - Internal: `postgresql://hms12_user:2s6jhXNqkWkn70iumpBuIPc28NOmEnPi@dpg-dc7dopetlv9c73e5je50-a.oregon-postgres.render.com/hms12` (use this one!)
 
 ### Backend (Render Web Service)
-- **Service Name**: `hms-backend` (or `hms-backend-5fk4`)
-- **URL**: `https://hms-backend-5fk4.onrender.com`
+- **Service Name**: `hms-backend-hm31`
+- **URL**: `https://hms-backend-hm31.onrender.com`
 - **Runtime**: Python 3.12
 - **Root Directory**: `backend`
 
@@ -200,7 +200,7 @@ npm run dev
 ## Status
 
 **Last Updated**: 2025-01-XX  
-**Backend URL**: https://hms-backend-5fk4.onrender.com  
+**Backend URL**: https://hms-backend-hm31.onrender.com  
 **Frontend URL**: (Add your Vercel URL here)  
 **Database**: hms12 on Render PostgreSQL  
-**Status**: 🔄 Configuration in progress
+**Status**: ✅ Backend Live
